@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: "Figtree", sans-serif;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: hsl(47, 88%, 63%);
+    }
+
+    img {
+      margin: 6px;
+      border-radius: 10px;
+    }
+
+    .img {
+      display: flex;
+      justify-content: center;
+    }
+
+    .blog {
+      border: 1px solid black;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      height: 400px;
+      width: 300px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 5px 5px black;
+
+    }
+
+    #but {
+      margin: 0 200px 0 20px;
+
+      padding: 4px;
+      text-align: center;
+      font-size: small;
+      font-weight: bold;
+      background-color: hsl(47, 88%, 63%);
+      border-radius: 3.5px;
+    }
+
+    h6,
+    h3,
+    p {
+      margin-left: 20px;
+    }
+
+    .prof {
+      display: flex;
+      align-items: center;
+      margin-left: 10px;
+      gap: 6px;
+    }
+
+    .prof img {
+
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    h3 {
+      font-size: large;
+font-weight: 700;
+    }
+
+    h5 {
+      /* font-weight: 540; */
+      font-size: small;
+
+    }
+
+    h6 {
+      color: hsl(0, 0%, 7%);
+
+    }
+
+    p {
+      color: hsl(0, 0%, 42%);
+
+      font-size: small;
+
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="blog">
+      <div class="img">
+        <img src="illustration-article.svg" alt="" width="270px">
+      </div>
+      <span id="but"><b>Learning</b></span>
+
+      <h6>Published 13 Feb 2026</h6>
+
+      <h3>HTML & CSS foundations</h3>
+
+      <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
+      <div class="prof">
+        <img src="Instagram icon.jpg" alt="">
+        <h5><b>_hmm.moiz</b></h5>
+      </div>
+    </div>
+  </main>
+
+</body>
+
+</html>
